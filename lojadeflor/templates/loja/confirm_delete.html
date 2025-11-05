@@ -1,0 +1,5 @@
+<h3> Deseja realmente excluir "{{ flor }}"? </h3>
+<form method="post">{% csrf_token %}
+    <button type="submit">Excluir</button>
+    <a href="{% url 'flor_list' %}">Cancelar</a>
+</form>

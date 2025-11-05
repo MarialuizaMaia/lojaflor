@@ -1,0 +1,9 @@
+<h2> Lista de flores </h2>
+<ul>
+    {% for p in flores %}
+    <li> {{ p.flor}} - R$ {{ p.preco }} <li>
+        {% empty %}
+        <li> nenhuma flor cadastrada <li>
+            {% endfor %}
+<ul>
+                
